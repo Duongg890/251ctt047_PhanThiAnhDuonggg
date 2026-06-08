@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bảng điều khiển học tập</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-mssv="251CTT047">
+    <div class="app">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo">AD</div>
+          <span>Khoá học web</span>
+        </div>
+        <nav class="sidebar-menu">
+          <a href="#" class="menu-item active">Dashboard</a>
+          <a href="#" class="menu-item">Môn học</a>
+          <a href="#" class="menu-item">Bài tập</a>
+          <a href="#" class="menu-item">Kết quả học tập</a>
+          <a href="#" class="menu-item">Tài khoản</a>
+        </nav>
+      </aside>
+
+      <div class="content">
+        <header class="topbar">
+          <div class="brand">
+            <div class="logo"></div>
+            <div>
+              <p class="site-name">Learning Dashboard</p>
+              <p class="site-description">Các khoá học làm web của bạn</p>
+            </div>
+          </div>
+          <div class="student-info">
+            <img src="images/AD.jpg" alt="Avatar" />
+            <div>
+              <p>Phan Thị Ánh Dương</p>
+              <p>MSSV: 251CTT047</p>
+            </div>
+          </div>
+        </header>
+
+        <main>
+          <section class="overview">
+            <div class="overview-header">
+              <div>
+                <h2>Khóa học của bạn</h2>
+                <p>Chọn nút "Xem" để hiển thị môn học đang chọn.</p>
+              </div>
+              <div class="layout-label">
+                Bố cục: <span class="layout-mode">Chưa xác định</span>
+              </div>
+            </div>
+
+            <div class="course-grid grid-3">
+              <article
+                class="course-card"
+                data-course="HTML/CSS"
+                data-progress="90%"
+              >
+                <img src="images/hc.png" alt="HTML/CSS" />
+                <h3>HTML/CSS</h3>
+                <div class="progress-bar"><span style="width: 90%"></span></div>
+                <p>Tiến độ: 90%</p>
+                <button class="view-course">Xem</button>
+              </article>
+
+              <article
+                class="course-card"
+                data-course="JavaScript"
+                data-progress="80%"
+              >
+                <img src="images/js.png" alt="JavaScript" />
+                <h3>JavaScript</h3>
+                <div class="progress-bar"><span style="width: 80%"></span></div>
+                <p>Tiến độ: 80%</p>
+                <button class="view-course">Xem</button>
+              </article>
+
+              <article
+                class="course-card"
+                data-course="PHP"
+                data-progress="75%"
+              >
+                <img src="images/php.png" alt="PHP" />
+                <h3>PHP</h3>
+                <div class="progress-bar"><span style="width: 75%"></span></div>
+                <p>Tiến độ: 75%</p>
+                <button class="view-course">Xem</button>
+              </article>
+
+              <article
+                class="course-card"
+                data-course="MySQL"
+                data-progress="85%"
+              >
+                <img src="images/mysql.png" alt="MySQL" />
+                <h3>MySQL</h3>
+                <div class="progress-bar"><span style="width: 85%"></span></div>
+                <p>Tiến độ: 85%</p>
+                <button class="view-course">Xem</button>
+              </article>
+
+              <article
+                class="course-card"
+                data-course="Laravel"
+                data-progress="60%"
+              >
+                <img src="images/laravel.png" alt="Laravel" />
+                <h3>Laravel</h3>
+                <div class="progress-bar"><span style="width: 60%"></span></div>
+                <p>Tiến độ: 60%</p>
+                <button class="view-course">Xem</button>
+              </article>
+
+              <article
+                class="course-card"
+                data-course="AI Cơ bản"
+                data-progress="70%"
+              >
+                <img src="images/ai.png" alt="AI Cơ bản" />
+                <h3>AI Cơ bản</h3>
+                <div class="progress-bar"><span style="width: 70%"></span></div>
+                <p>Tiến độ: 70%</p>
+                <button class="view-course">Xem</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="stats-panel">
+            <div class="stat-card">
+              <p class="stat-number">6</p>
+              <p class="stat-label">Số môn học</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-number">14</p>
+              <p class="stat-label">Số bài tập</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-number">8.6</p>
+              <p class="stat-label">Điểm trung bình</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-number">18</p>
+              <p class="stat-label">Tín chỉ tích lũy</p>
+            </div>
+          </section>
+
+          <section class="selected-course">
+            <h2>MÔN HỌC ĐANG CHỌN</h2>
+            <p>Mục đang chọn: <span id="selected-menu">Dashboard</span></p>
+            <p>Tên môn học: <span id="selected-activity">Chưa chọn</span></p>
+            <p>Tiến độ: <span id="selected-points">0%</span></p>
+          </section>
+        </main>
+
+        <footer class="page-footer">
+          <p>MSSV: \251CTT047</p>
+          <p>Họ tên: Phan Thị Ánh Dương</p>
+          <p>Ngày thi: 08/06/2026</p>
+        </footer>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
